@@ -19,7 +19,7 @@ export default function Projects() {
         </div>
 
         {/* Project Navigation / Constellation Selection */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-8">
           {projectsData.map((proj) => {
             const isSelected = activeProject.id === proj.id;
             return (
