@@ -14,23 +14,48 @@ export const certificationsData = [
     code: "ANTHROPIC-CLAUDE-CORE",
     type: "LLM Architecture & Prompt Logic",
     date: "2026"
+  },
+  {
+    id: "CERT-03",
+    title: "The Web Developer Bootcamp 2026",
+    issuer: "Udemy · Colt Steele",
+    code: "UDEMY-COMPLETED",
+    type: "Full-Stack Web Development",
+    date: "2026"
+  },
+  {
+    id: "CERT-04",
+    title: "The Front End with 7 Quick Projects",
+    issuer: "Udemy · Mike Merkur",
+    code: "UDEMY-COMPLETED",
+    type: "Frontend Engineering & Projects",
+    date: "2026"
   }
 ];
 
 export const communityData = [
   {
-    title: "GSSoC 2026",
+    title: "GirlScript Summer of Code 2026",
     roles: ["Contributor", "Campus Ambassador"],
+    category: "Open Source",
     tag: "Open Source Ecosystem"
   },
   {
     title: "Zapp Chess",
     roles: ["Campus Ambassador"],
+    category: "Campus Ambassador",
     tag: "Community Growth"
+  },
+  {
+    title: "Campus Crew",
+    roles: ["Campus Ambassador"],
+    category: "Campus Ambassador",
+    tag: "Student Community"
   },
   {
     title: "Unlox Academy",
     roles: ["Campus Ambassador"],
+    category: "Campus Ambassador",
     tag: "Tech Education"
   }
 ];

@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowDown, ArrowRight, ArrowUpRight, Github, Linkedin } from 'lucide-react';
 import { projectsData } from '../data/projects';
-import { experienceData } from '../data/experience';
+import { experienceData, leadershipData } from '../data/experience';
 
 export default function Hero({ onNavigate }) {
   const jumpTo = (id) => {
@@ -15,9 +15,9 @@ export default function Hero({ onNavigate }) {
 
   const stats = [
     { value: `${projectsData.length}`, label: 'SYSTEMS BUILT', target: 'projects' },
-    { value: `${experienceData.length}`, label: 'ACTIVE INTERNSHIPS', target: 'experience' },
-    { value: '2nd', label: 'BLACK-BOX HACKATHON (750+)', target: 'milestones' },
-    { value: 'GSSoC', label: '2026 CONTRIBUTOR', target: 'community' }
+    { value: `${experienceData.length}`, label: 'INTERNSHIPS COMPLETED', target: 'experience' },
+    { value: `${leadershipData.length}`, label: 'CAMPUS ROLES', target: 'experience' },
+    { value: '2nd', label: 'BLACK-BOX HACKATHON (750+)', target: 'milestones' }
   ];
 
   return (
