@@ -21,6 +21,7 @@ export default function App() {
   const [enterProgress, setEnterProgress] = useState(0);
   const [scrollProgress, setScrollProgress] = useState(0);
   const contentRef = useRef(null);
+  const lenisRef = useRef(null);
 
   // Initialize Lenis Smooth Scroll
   useEffect(() => {
@@ -31,27 +32,43 @@ export default function App() {
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
     });
+    lenisRef.current = lenis;
 
     const handleScroll = () => {
       const total = document.documentElement.scrollHeight - window.innerHeight;
       const current = window.scrollY;
-      const p = total > 0 ? current / total : 0;
+      const p = total > 0 ? Math.min(1, Math.max(0, current / total)) : 0;
       setScrollProgress(p);
     };
 
+    handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
 
+    let rafId;
     function raf(time) {
       lenis.raf(time);
-      requestAnimationFrame(raf);
+      rafId = requestAnimationFrame(raf);
     }
-    requestAnimationFrame(raf);
+    rafId = requestAnimationFrame(raf);
 
     return () => {
+      cancelAnimationFrame(rafId);
       window.removeEventListener('scroll', handleScroll);
       lenis.destroy();
+      lenisRef.current = null;
     };
   }, [isEntered]);
+
+  // Smooth jump handler routed through Lenis when active
+  const handleNavigate = (id) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    if (lenisRef.current) {
+      lenisRef.current.scrollTo(el, { offset: id === 'hero' ? 0 : -56, duration: 1.0 });
+    } else {
+      el.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
 
   // Cinematic "ENTER THE LAB" sequence
   const handleEnterLab = () => {
@@ -100,10 +117,10 @@ export default function App() {
         ref={contentRef}
         className={`${!isEntered && enterProgress === 0 ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}
       >
-        <Navigation />
+        <Navigation onNavigate={handleNavigate} />
         
         <main className="relative z-10 flex flex-col">
-          <Hero />
+          <Hero onNavigate={handleNavigate} />
           <Origin />
           <DataField />
           <Milestones />

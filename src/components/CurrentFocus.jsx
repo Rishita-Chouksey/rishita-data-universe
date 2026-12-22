@@ -4,7 +4,7 @@ export default function CurrentFocus() {
   const focusAreas = ["DATA SCIENCE", "MACHINE LEARNING", "AI / NLP", "DSA"];
 
   return (
-    <section className="relative py-20 px-6 md:px-14 z-10 flex justify-center border-y border-white/5 bg-black/20">
+    <section id="focus" className="relative py-20 px-6 md:px-14 z-10 flex justify-center border-y border-white/5 bg-black/20">
       <div className="max-w-4xl w-full text-center">
         <div className="mono text-xs text-violet-400 mb-3 tracking-widest">SYSTEM STATUS // ACTIVE FOCUS</div>
         

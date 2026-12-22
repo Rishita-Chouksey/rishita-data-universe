@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { projectsData } from '../data/projects';
-import { Github, ExternalLink, Code2, Award } from 'lucide-react';
+import { Github, ExternalLink, Award } from 'lucide-react';
 
 export default function Projects() {
   const [activeProject, setActiveProject] = useState(projectsData[0]);

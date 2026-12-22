@@ -1,6 +1,6 @@
 import React from 'react';
 import { communityData } from '../data/certifications';
-import { Globe, Users } from 'lucide-react';
+import { Globe } from 'lucide-react';
 
 export default function OpenSource() {
   return (

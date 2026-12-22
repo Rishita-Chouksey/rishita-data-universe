@@ -4,7 +4,6 @@ import * as THREE from 'three';
 
 export default function DataParticleField({ isEntered, enterProgress, scrollProgress = 0, isMobile = false }) {
   const pointsRef = useRef();
-  const linesRef = useRef();
 
   const particleCount = isMobile ? 1200 : 3200;
 
