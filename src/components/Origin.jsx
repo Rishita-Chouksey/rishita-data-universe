@@ -1,6 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { BrainCircuit, FunctionSquare, Network, Fingerprint, Scan, ShieldCheck } from 'lucide-react';
-import rishitaImg from '../assets/rishita.jpg';
+import rishitaImg from '../assets/rishita.jpeg';
 
 export default function Origin() {
   const [activeNode, setActiveNode] = useState(0);
