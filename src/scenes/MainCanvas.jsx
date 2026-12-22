@@ -38,12 +38,7 @@ export default function MainCanvas({ isEntered, enterProgress, scrollProgress })
       >
         <Suspense fallback={null}>
           <CameraRig isEntered={isEntered} enterProgress={enterProgress} scrollProgress={scrollProgress} />
-          <MorphingGeometry
-            isEntered={isEntered}
-            enterProgress={enterProgress}
-            scrollProgress={scrollProgress}
-            isMobile={isMobile}
-          />
+          <MorphingGeometry isEntered={isEntered} enterProgress={enterProgress} isMobile={isMobile} />
           <DataParticleField
             isEntered={isEntered}
             enterProgress={enterProgress}
