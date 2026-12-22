@@ -133,6 +133,11 @@ export default function Experience() {
                     <div>
                       <h3 className="text-lg font-medium text-white mb-1">{item.role}</h3>
                       <div className="mono text-xs text-gray-400">{item.organization}</div>
+                      {item.duration && (
+                        <div className="mono text-[10px] text-cyan-300/90 mt-2">
+                          DURATION: {item.duration}
+                        </div>
+                      )}
                     </div>
                   </div>
                 );

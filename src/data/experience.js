@@ -41,6 +41,13 @@ export const leadershipData = [
     category: "Leadership"
   },
   {
+    id: "LEAD-04",
+    organization: "Soft Computing Research Society",
+    role: "Graphics Co-Lead",
+    category: "Leadership",
+    duration: "2 Months"
+  },
+  {
     id: "COORD-01",
     organization: "MITS",
     role: "Department Internship Coordinator",

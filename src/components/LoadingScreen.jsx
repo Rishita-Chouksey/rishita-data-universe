@@ -30,7 +30,7 @@ export default function LoadingScreen({ onEnterLab }) {
           <span>RISHITA // DATA UNIVERSE</span>
         </div>
         <div className="mono text-[10px] text-gray-500 hidden sm:block">
-          MITS · GWALIOR // BTMC24O1110
+          MITS · GWALIOR
         </div>
       </div>
 
